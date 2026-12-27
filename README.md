@@ -18,8 +18,8 @@ I care most about trust, verification and decision-making: giving people and sys
 
 ### Verivo: trust and skill verification for Nigeria's trades
 
-[![Live demo](https://img.shields.io/badge/Live_demo-29335C?style=for-the-badge&logo=vercel&logoColor=white)](https://verivo-tau.vercel.app/)
-![Award](https://img.shields.io/badge/Top_10-TIC_2026_Grand_Finale-E4572E?style=for-the-badge&labelColor=29335C)
+[![Live demo](https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://verivo-tau.vercel.app/)
+![Top 10 · TIC 2026 Grand Finale](https://img.shields.io/badge/Top_10-TIC_2026_Grand_Finale-E4572E?style=flat-square)
 
 I've worked on the AI diagnostic interview (including voice), the RAG pipeline for skill assessment, backend APIs and the trust scoring logic.
 
@@ -27,15 +27,15 @@ I've worked on the AI diagnostic interview (including voice), the RAG pipeline f
 
 ### Kredo: banking assistant on Telegram
 
-[![Try it on Telegram](https://img.shields.io/badge/Try_it_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kredo_financeBot)
-![Award](https://img.shields.io/badge/4th-Ecobank_InnovateX_2026-E4572E?style=for-the-badge&labelColor=29335C)
+[![Try it on Telegram](https://img.shields.io/badge/Try_it_on_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/kredo_financeBot)
+![4th · Ecobank InnovateX 2026](https://img.shields.io/badge/4th-Ecobank_InnovateX_2026-E4572E?style=flat-square)
 
 Extracts intent from English, Pidgin and Yoruba input in multiple formats.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![grammY](https://img.shields.io/badge/grammY-26A5E4?style=flat-square&logo=telegram&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![grammY](https://img.shields.io/badge/grammY-009DCA?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ### LoidAI and LoidBot: health app with AI first-aid guidance
-![Award](https://img.shields.io/badge/1st-STACK_Reform_2025-F58549?style=for-the-badge&labelColor=29335C) ![Award](https://img.shields.io/badge/3rd-Lagos_Impact_Hackathon_2025-F58549?style=for-the-badge&labelColor=29335C)
+![1st · STACK Reform 2025](https://img.shields.io/badge/1st-STACK_Reform_2025-F58549?style=flat-square) ![3rd · Lagos Impact Hackathon 2025](https://img.shields.io/badge/3rd-Lagos_Impact_Hackathon_2025-F58549?style=flat-square)
 
 A React Native health and wearables app, with a RAG-powered first-aid assistant built alongside it.
 
