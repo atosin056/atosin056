@@ -19,27 +19,27 @@ I care most about trust, verification and decision-making: giving people and sys
 ### Verivo: trust and skill verification for Nigeria's trades
 
 **[Live demo →](https://verivo-tau.vercel.app/)**
-$\color{#E4572E}{\textbf{Top 10, TIC 2026 Grand Finale}}$
+$\colorbox{#B5451F}{\textsf{Top 10, TIC 2026 Grand Finale}}$
 
 I've worked on the AI diagnostic interview (including voice), the RAG pipeline for skill assessment, backend APIs and the trust scoring logic.
 
-$\color{#5FAD4E}{\textsf{Node.js}}$ $\color{#3AA9C9}{\textsf{React}}$ $\color{#D63AFF}{\textsf{JWT}}$ $\color{#8B949E}{\textsf{Pinecone}}$ $\color{#9B87C9}{\textsf{Gemini}}$
+$\colorbox{#3C7A30}{\textsf{Node.js}}$ $\colorbox{#1F7A93}{\textsf{React}}$ $\colorbox{#8A2BA8}{\textsf{JWT}}$ $\colorbox{#59616B}{\textsf{Pinecone}}$ $\colorbox{#6A559C}{\textsf{Gemini}}$
 
 ### Kredo: banking assistant on Telegram
 
 **[Try it on Telegram →](https://t.me/kredo_financeBot)**
-$\color{#E4572E}{\textbf{4th, Ecobank InnovateX 2026}}$
+$\colorbox{#B5451F}{\textsf{4th, Ecobank InnovateX 2026}}$
 
 Extracts intent from English, Pidgin and Yoruba input in multiple formats.
 
-$\color{#5FAD4E}{\textsf{Node.js}}$ $\color{#2AA7D9}{\textsf{grammY}}$ $\color{#9B87C9}{\textsf{Gemini}}$ $\color{#5B8DB8}{\textsf{MySQL}}$
+$\colorbox{#3C7A30}{\textsf{Node.js}}$ $\colorbox{#19749A}{\textsf{grammY}}$ $\colorbox{#6A559C}{\textsf{Gemini}}$ $\colorbox{#356690}{\textsf{MySQL}}$
 
 ### LoidAI and LoidBot: health app with AI first-aid guidance
-$\color{#E4572E}{\textbf{1st, STACK Reform 2025}}$ $\color{#E4572E}{\textbf{3rd, Lagos Impact Hackathon 2025}}$
+$\colorbox{#B5451F}{\textsf{1st, STACK Reform 2025}}$ $\colorbox{#B5451F}{\textsf{3rd, Lagos Impact Hackathon 2025}}$
 
 A React Native health and wearables app, with a RAG-powered first-aid assistant built alongside it.
 
-$\color{#3AA9C9}{\textsf{React Native}}$ $\color{#8F93CC}{\textsf{PHP}}$ $\color{#5B8DB8}{\textsf{MySQL}}$ $\color{#8B949E}{\textsf{Pinecone}}$ $\color{#9B87C9}{\textsf{Gemini}}$
+$\colorbox{#1F7A93}{\textsf{React Native}}$ $\colorbox{#565A93}{\textsf{PHP}}$ $\colorbox{#356690}{\textsf{MySQL}}$ $\colorbox{#59616B}{\textsf{Pinecone}}$ $\colorbox{#6A559C}{\textsf{Gemini}}$
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:29335C,100:E4572E&height=3&width=100%25" width="100%"/>
 
