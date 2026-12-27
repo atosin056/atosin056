@@ -18,28 +18,28 @@ I care most about trust, verification and decision-making: giving people and sys
 
 ### Verivo: trust and skill verification for Nigeria's trades
 
-**[Live demo →](https://verivo-tau.vercel.app/)**
-![Top 10, TIC 2026 Grand Finale](https://img.shields.io/badge/Top_10%2C_TIC_2026_Grand_Finale-E4572E?style=flat-square)
+[![Live demo](https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://verivo-tau.vercel.app/)
+![Top 10 · TIC 2026 Grand Finale](https://img.shields.io/badge/Top_10-TIC_2026_Grand_Finale-E4572E?style=flat-square)
 
 I've worked on the AI diagnostic interview (including voice), the RAG pipeline for skill assessment, backend APIs and the trust scoring logic.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square) ![React](https://img.shields.io/badge/React-1F7A93?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-8A2BA8?style=flat-square) ![Pinecone](https://img.shields.io/badge/Pinecone-59616B?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 ### Kredo: banking assistant on Telegram
 
-**[Try it on Telegram →](https://t.me/kredo_financeBot)**
-![4th, Ecobank InnovateX 2026](https://img.shields.io/badge/4th%2C_Ecobank_InnovateX_2026-E4572E?style=flat-square)
+[![Try it on Telegram](https://img.shields.io/badge/Try_it_on_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/kredo_financeBot)
+![4th · Ecobank InnovateX 2026](https://img.shields.io/badge/4th-Ecobank_InnovateX_2026-E4572E?style=flat-square)
 
 Extracts intent from English, Pidgin and Yoruba input in multiple formats.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square) ![grammY](https://img.shields.io/badge/grammY-009DCA?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![grammY](https://img.shields.io/badge/grammY-009DCA?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ### LoidAI and LoidBot: health app with AI first-aid guidance
-![1st, STACK Reform 2025](https://img.shields.io/badge/1st%2C_STACK_Reform_2025-E4572E?style=flat-square) ![3rd, Lagos Impact Hackathon 2025](https://img.shields.io/badge/3rd%2C_Lagos_Impact_Hackathon_2025-E4572E?style=flat-square)
+![1st · STACK Reform 2025](https://img.shields.io/badge/1st-STACK_Reform_2025-F58549?style=flat-square) ![3rd · Lagos Impact Hackathon 2025](https://img.shields.io/badge/3rd-Lagos_Impact_Hackathon_2025-F58549?style=flat-square)
 
 A React Native health and wearables app, with a RAG-powered first-aid assistant built alongside it.
 
-![React Native](https://img.shields.io/badge/React_Native-1F7A93?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square) ![Pinecone](https://img.shields.io/badge/Pinecone-59616B?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:29335C,100:E4572E&height=3&width=100%25" width="100%"/>
 
@@ -60,8 +60,8 @@ Building **Cue**, a student app for class updates, timetables and GPA planning.
 
 <div align="center">
 
-**[LinkedIn](https://www.linkedin.com/in/oluwatosin-lloyd-akinfenwa-521a58259/)**
-**[Email](mailto:atosin056@gmail.com)**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oluwatosin-lloyd-akinfenwa-521a58259/)
+[![Email](https://img.shields.io/badge/Email-E4572E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:atosin056@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:29335C,50:E4572E,100:F58549&height=100&section=footer" width="100%"/>
 
