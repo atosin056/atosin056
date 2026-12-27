@@ -21,7 +21,7 @@ I care most about trust, verification and decision-making: giving people and sys
 [![Live demo](https://img.shields.io/badge/Live_demo-000000?style=flat-square&logo=vercel&logoColor=white)](https://verivo-tau.vercel.app/)
 ![Top 10 · TIC 2026 Grand Finale](https://img.shields.io/badge/Top_10-TIC_2026_Grand_Finale-E4572E?style=flat-square)
 
-I've worked on the AI diagnostic interview (including voice), the RAG pipeline for skill assessment, backend APIs and the trust scoring logic.
+Assesses informal tradespeople's skills to build trust with employers. I've worked on the AI diagnostic interview (including voice), the retrieval-augmented generation (RAG) pipeline, backend APIs and the trust scoring logic.
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
@@ -30,14 +30,14 @@ I've worked on the AI diagnostic interview (including voice), the RAG pipeline f
 [![Try it on Telegram](https://img.shields.io/badge/Try_it_on_Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/kredo_financeBot)
 ![4th · Ecobank InnovateX 2026](https://img.shields.io/badge/4th-Ecobank_InnovateX_2026-E4572E?style=flat-square)
 
-Extracts intent from English, Pidgin and Yoruba input in multiple formats.
+Turns English, Pidgin and Yoruba input in multiple formats into banking intents. I built the Telegram bot and the Gemini intent extraction.
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![grammY](https://img.shields.io/badge/grammY-009DCA?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ### LoidAI and LoidBot: health app with AI first-aid guidance
 ![1st · STACK Reform 2025](https://img.shields.io/badge/1st-STACK_Reform_2025-F58549?style=flat-square) ![3rd · Lagos Impact Hackathon 2025](https://img.shields.io/badge/3rd-Lagos_Impact_Hackathon_2025-F58549?style=flat-square)
 
-A React Native health and wearables app, with a RAG-powered first-aid assistant built alongside it.
+A health and wearables app whose first-aid assistant answers in text with recommended videos. I built the React Native app and the retrieval-augmented generation (RAG) assistant with Pinecone and Gemini.
 
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
