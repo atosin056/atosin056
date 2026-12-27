@@ -19,27 +19,27 @@ I care most about trust, verification and decision-making: giving people and sys
 ### Verivo: trust and skill verification for Nigeria's trades
 
 **[Live demo →](https://verivo-tau.vercel.app/)**
-$\colorbox{#B5451F}{\textsf{Top 10, TIC 2026 Grand Finale}}$
+![Top 10, TIC 2026 Grand Finale](https://img.shields.io/badge/Top_10%2C_TIC_2026_Grand_Finale-E4572E?style=flat-square)
 
 I've worked on the AI diagnostic interview (including voice), the RAG pipeline for skill assessment, backend APIs and the trust scoring logic.
 
-$\colorbox{#3C7A30}{\textsf{Node.js}}$ $\colorbox{#1F7A93}{\textsf{React}}$ $\colorbox{#8A2BA8}{\textsf{JWT}}$ $\colorbox{#59616B}{\textsf{Pinecone}}$ $\colorbox{#6A559C}{\textsf{Gemini}}$
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square) ![React](https://img.shields.io/badge/React-1F7A93?style=flat-square) ![JWT](https://img.shields.io/badge/JWT-8A2BA8?style=flat-square) ![Pinecone](https://img.shields.io/badge/Pinecone-59616B?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square)
 
 ### Kredo: banking assistant on Telegram
 
 **[Try it on Telegram →](https://t.me/kredo_financeBot)**
-$\colorbox{#B5451F}{\textsf{4th, Ecobank InnovateX 2026}}$
+![4th, Ecobank InnovateX 2026](https://img.shields.io/badge/4th%2C_Ecobank_InnovateX_2026-E4572E?style=flat-square)
 
 Extracts intent from English, Pidgin and Yoruba input in multiple formats.
 
-$\colorbox{#3C7A30}{\textsf{Node.js}}$ $\colorbox{#19749A}{\textsf{grammY}}$ $\colorbox{#6A559C}{\textsf{Gemini}}$ $\colorbox{#356690}{\textsf{MySQL}}$
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square) ![grammY](https://img.shields.io/badge/grammY-009DCA?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square)
 
 ### LoidAI and LoidBot: health app with AI first-aid guidance
-$\colorbox{#B5451F}{\textsf{1st, STACK Reform 2025}}$ $\colorbox{#B5451F}{\textsf{3rd, Lagos Impact Hackathon 2025}}$
+![1st, STACK Reform 2025](https://img.shields.io/badge/1st%2C_STACK_Reform_2025-E4572E?style=flat-square) ![3rd, Lagos Impact Hackathon 2025](https://img.shields.io/badge/3rd%2C_Lagos_Impact_Hackathon_2025-E4572E?style=flat-square)
 
 A React Native health and wearables app, with a RAG-powered first-aid assistant built alongside it.
 
-$\colorbox{#1F7A93}{\textsf{React Native}}$ $\colorbox{#565A93}{\textsf{PHP}}$ $\colorbox{#356690}{\textsf{MySQL}}$ $\colorbox{#59616B}{\textsf{Pinecone}}$ $\colorbox{#6A559C}{\textsf{Gemini}}$
+![React Native](https://img.shields.io/badge/React_Native-1F7A93?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square) ![Pinecone](https://img.shields.io/badge/Pinecone-59616B?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:29335C,100:E4572E&height=3&width=100%25" width="100%"/>
 
