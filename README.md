@@ -34,7 +34,7 @@ Assesses informal tradespeople's skills to build trust with employers. I've work
 
 Turns English, Pidgin and Yoruba input in multiple formats into banking intents. I built the Telegram bot and the Gemini intent extraction.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![grammY](https://img.shields.io/badge/grammY-009DCA?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![grammY](https://img.shields.io/badge/grammY-009DFF?style=for-the-badge&logo=telegram&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 ### LoidAI and LoidBot: health app with AI first-aid guidance
 ![1st · STACK Reform 2025](https://img.shields.io/badge/1st-STACK_Reform_2025-F58549?style=flat-square) ![3rd · Lagos Impact Hackathon 2025](https://img.shields.io/badge/3rd-Lagos_Impact_Hackathon_2025-F58549?style=flat-square)
