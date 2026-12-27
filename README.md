@@ -6,11 +6,13 @@
 
 </div>
 
-I'm Oluwatosin Akinfenwa, a software engineer and Computer Science student at UNILAG. I build products across web, mobile and backend, and I learn whatever the problem demands.
+I'm Oluwatosin Akinfenwa, a software engineer and Computer Science student at the University of Lagos (UNILAG), with a strong interest in backend engineering and building reliable, scalable software systems.
 
-I started with PHP, MySQL and JavaScript, then moved to React, React Native, Node.js and Express. Today much of my work is applied AI: retrieval, embeddings and LLMs, used where they make a system genuinely more useful, not as a chatbot bolted on.
+I started with PHP, MySQL and JavaScript, gradually expanding into React, React Native, Node.js and Express. Over time, I've become increasingly drawn to the backend: designing APIs, structuring databases, handling application logic, integrating services and understanding what makes systems reliable beyond simply getting them to work.
 
-I care most about trust, verification and decision-making: giving people and systems the evidence to make a better call. I'm now going deeper into Python, data science and NLP, to understand the models and data behind the APIs I use.
+Much of my recent work also explores applied AI, particularly retrieval systems, embeddings and LLM integrations. I'm interested in using these technologies to solve practical problems, rather than adding AI where it isn't needed.
+
+I enjoy working across the stack and can take ideas from the backend to the user interface, but backend engineering is where I'm most focused on growing. I'm currently deepening my knowledge of TypeScript and Python while strengthening my understanding of software architecture, system design and the fundamentals behind the tools I use.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:29335C,100:E4572E&height=3&width=100%25" width="100%"/>
 
