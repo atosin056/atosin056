@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F58549,50:E4572E,100:29335C&height=200&section=header&text=Hi%2C%20I'm%20Tosin%20%F0%9F%91%8B&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=E4572E&center=true&vCenter=true&width=600&lines=Full-stack+%2B+backend+developer;Based+in+Nigeria+%F0%9F%87%B3%F0%9F%87%AC;Building+AI-powered+products;RAG+%2B+vector+search+%2B+LLM+integrations;Currently+diving+into+Python+%26+Data+Science" alt="Full-stack and backend developer in Nigeria, building AI-powered products"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=E4572E&center=true&vCenter=true&width=600&lines=Full-stack+%2B+backend+developer;Building+AI-powered+products;Based+in+Nigeria" alt="Full-stack and backend developer in Nigeria, building AI-powered products"/>
 
 </div>
 
@@ -17,6 +17,8 @@ I care most about trust, verification and decision-making: giving people and sys
 ## Selected Work
 
 ### Verivo: trust and skill verification for Nigeria's trades
+
+[![Live demo](https://img.shields.io/badge/Live_demo-29335C?style=for-the-badge&logo=vercel&logoColor=white)](https://verivo-tau.vercel.app/)
 ![Award](https://img.shields.io/badge/Top_10-TIC_2026_Grand_Finale-E4572E?style=for-the-badge&labelColor=29335C)
 
 I've worked on the AI diagnostic interview (including voice), the RAG pipeline for skill assessment, backend APIs and the trust scoring logic.
@@ -24,6 +26,8 @@ I've worked on the AI diagnostic interview (including voice), the RAG pipeline f
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 ### Kredo: banking assistant on Telegram
+
+[![Try it on Telegram](https://img.shields.io/badge/Try_it_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/kredo_financeBot)
 ![Award](https://img.shields.io/badge/4th-Ecobank_InnovateX_2026-E4572E?style=for-the-badge&labelColor=29335C)
 
 Extracts intent from English, Pidgin and Yoruba input in multiple formats.
@@ -41,16 +45,10 @@ A React Native health and wearables app, with a RAG-powered first-aid assistant 
 
 ## Stack
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+**Languages:** TypeScript, JavaScript, PHP, SQL<br>
+**Web and mobile:** React, React Native, Expo<br>
+**Backend and data:** Node.js, Express, MySQL, WebSockets, JWT<br>
+**AI:** RAG, Pinecone, Gemini
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:29335C,100:E4572E&height=3&width=100%25" width="100%"/>
 
